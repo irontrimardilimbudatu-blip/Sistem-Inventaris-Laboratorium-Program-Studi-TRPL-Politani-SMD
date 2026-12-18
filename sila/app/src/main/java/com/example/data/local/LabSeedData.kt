@@ -1,0 +1,61 @@
+package com.example.data.local
+
+import com.example.data.model.ItemCategory
+import com.example.data.model.LabItemEntity
+
+object LabSeedData {
+    // Seluruh 51 item dari Checklist Pengantaran Bahan Praktek TRPL (S1 Terapan) beserta foto resolusi tajam
+    val trplCatalogItems: List<LabItemEntity> = listOf(
+        LabItemEntity(1, "TRPL-01", "ESP32 NodeMCU Development Board", "Dual-core Tensilica LX6, 2.4GHz Wi-Fi & Bluetooth, 30 GPIO, Micro-USB", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Mikrokontroler A1", imageKey = "img_item_01"),
+        LabItemEntity(2, "TRPL-02", "Sensor Suhu & Kelembaban DHT22", "Module version with pull-up resistor, 0-5V range, 20-80% RH, 3-pin interface", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Sensor A2", imageKey = "img_item_02"),
+        LabItemEntity(3, "TRPL-03", "PIR Motion Sensor HC-SR501", "Passive Infrared Sensor, adjustable delay and sensitivity, repeatable trigger", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Sensor A2", imageKey = "img_item_03"),
+        LabItemEntity(4, "TRPL-04", "Sensor Jarak Ultrasonic HC-SR04", "40kHz ultrasonic transmitter/receiver, 2cm - 400cm range, high precision", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Sensor A2", imageKey = "img_item_04"),
+        LabItemEntity(5, "TRPL-05", "Water Flow Sensor G1/2\"", "Hall-effect flow sensor, 1-30 L/min range, water pressure <= 1.75 MPa, 3-pin interface", ItemCategory.ALAT, "Unit", 12, 12, location = "Rak Sensor A3", imageKey = "img_item_05"),
+        LabItemEntity(6, "TRPL-06", "Sensor Suhu Waterproof DS18B20", "1-wire digital thermometer probe, stainless steel shaft, -55C to 125C range", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Sensor A3", imageKey = "img_item_06"),
+        LabItemEntity(7, "TRPL-07", "LED Emitting Set (R, Y, G)", "3 Colors Pack (Red, Yellow, Green), 5mm diffused LED for traffic light simulation", ItemCategory.BAHAN, "Unit", 240, 240, location = "Laci Komponen B1", imageKey = "img_item_07"),
+        LabItemEntity(8, "TRPL-08", "Active Buzzer 5V", "5V Active electromagnetic buzzer, high decibel, breadboard friendly", ItemCategory.ALAT, "Unit", 10, 10, location = "Laci Komponen B1", imageKey = "img_item_08"),
+        LabItemEntity(9, "TRPL-09", "LCD Display 16x2 dengan I2C", "Character LCD 16 columns x 2 rows, blue backlight, I2C backpack interface (saves GPIO pins)", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Display A4", imageKey = "img_item_09"),
+        LabItemEntity(10, "TRPL-10", "Motor DC Kecil 3V-6V", "Low power DC motor, lightweight, operating current < 150mA", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Aktuator C1", imageKey = "img_item_10"),
+        LabItemEntity(11, "TRPL-11", "Stepper Motor + Driver ULN2003", "28BYJ-48 unipolar stepper motor, 5V DC, with ULN2003 Darlington driver board", ItemCategory.ALAT, "Unit", 30, 30, location = "Rak Aktuator C1", imageKey = "img_item_11"),
+        LabItemEntity(12, "TRPL-12", "Relay Module 1 Channel 5V", "5V relay with optocoupler isolation, supports AC 250V 10A / DC 30V 10A load", ItemCategory.ALAT, "Unit", 10, 10, location = "Rak Aktuator C2", imageKey = "img_item_12"),
+        LabItemEntity(13, "TRPL-13", "Resistor Assortment Kit", "Metal film resistors pack (100, 220, 330, 1k, 10k Ohm) for current limiting and pull-ups", ItemCategory.BAHAN, "Unit", 5, 5, location = "Laci Komponen B2", imageKey = "img_item_13"),
+        LabItemEntity(14, "TRPL-14", "Potentiometer 10k Ohm", "Rotary linear carbon film potentiometer, breadboard friendly", ItemCategory.BAHAN, "Unit", 10, 10, location = "Laci Komponen B2", imageKey = "img_item_14"),
+        LabItemEntity(15, "TRPL-15", "Transistor NPN 2N2222", "TO-92 package, 40V, 800mA switching transistors for motor drive circuits", ItemCategory.BAHAN, "Unit", 40, 40, location = "Laci Komponen B2", imageKey = "img_item_15"),
+        LabItemEntity(16, "TRPL-16", "Diode Proteksi 1N4007", "1A 1000V rectifier diode to protect transistors from motor inductive spikes", ItemCategory.BAHAN, "Unit", 40, 40, location = "Laci Komponen B3", imageKey = "img_item_16"),
+        LabItemEntity(17, "TRPL-17", "Kapasitor Elektrolit 1000uF", "16V Electrolytic capacitor for power stabilization", ItemCategory.BAHAN, "Unit", 20, 20, location = "Laci Komponen B3", imageKey = "img_item_17"),
+        LabItemEntity(18, "TRPL-18", "Push Button (Tombol Tekan)", "Tactile momentary push button (6x6x5mm), 4-pin, breadboard friendly", ItemCategory.BAHAN, "Unit", 20, 20, location = "Laci Komponen B3", imageKey = "img_item_18"),
+        LabItemEntity(19, "TRPL-19", "Solderless Breadboard MB-102", "830 tie-points, double terminal strip, clear labels, high quality", ItemCategory.ALAT, "Unit", 20, 20, location = "Rak Prototyping B4", imageKey = "img_item_19"),
+        LabItemEntity(20, "TRPL-20", "Kabel Jumper Kit (M-M, M-F, F-F)", "High quality jumper wire bundle (40pcs of each type: Male-Male, Male-Female, Female-Female)", ItemCategory.BAHAN, "Unit", 10, 10, location = "Rak Prototyping B4", imageKey = "img_item_20"),
+        LabItemEntity(21, "TRPL-21", "Monitor 19 HZ Portable Monitor", "19 inch LED screen, supports standard HDMI input for local programming on RPi 5", ItemCategory.ALAT, "Unit", 10, 10, location = "Lemari Perangkat D1", imageKey = "img_item_21"),
+        LabItemEntity(22, "TRPL-22", "Keyboard & Mouse USB Combo", "Standard desktop wired keyboard and optical mouse combo", ItemCategory.ALAT, "Unit", 5, 5, location = "Lemari Perangkat D1", imageKey = "img_item_22"),
+        LabItemEntity(23, "TRPL-23", "Pompa Peristaltik 12 V", "Pompa pengisi cairan/air presisi 12V DC", ItemCategory.ALAT, "Unit", 4, 4, location = "Rak IoT Hidroponik E1", imageKey = "img_item_23"),
+        LabItemEntity(24, "TRPL-24", "Alat Ukur Digital Kualitas Air 3 in 1", "Mengukur pH, TDS, dan Suhu air secara simultan", ItemCategory.ALAT, "Unit", 1, 1, location = "Lemari Instrumen E2", imageKey = "img_item_24"),
+        LabItemEntity(25, "TRPL-25", "Modul Relay 4 Channel 12V DC", "Modul relay 4 channel dengan optocoupler untuk kontrol pompa", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak IoT Hidroponik E1", imageKey = "img_item_25"),
+        LabItemEntity(26, "TRPL-26", "1 Set Serbuk Kalibrasi PH Meter", "Bubuk kalibrasi pH buffer (pH 4.00, 6.86, 9.18) isi 3pcs", ItemCategory.BAHAN, "Unit", 2, 2, location = "Lemari Instrumen E2", imageKey = "img_item_26"),
+        LabItemEntity(27, "TRPL-27", "Hi-Link HLK-PM12 12V DC", "Power supply modul step-down AC to DC 12V", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Power Supply F1", imageKey = "img_item_27"),
+        LabItemEntity(28, "TRPL-28", "Hi-Link HLK-PM05 5V DC", "Power supply modul step-down AC to DC 5V", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Power Supply F1", imageKey = "img_item_27"),
+        LabItemEntity(29, "TRPL-29", "Kotak Panel IP65", "Kotak panel outdoor tahan air IP65 untuk pelindung sirkuit IoT", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Enclosure F2", imageKey = "img_item_28"),
+        LabItemEntity(30, "TRPL-30", "Cable Gland / Kabel Gland PG7", "Kabel gland PG7 pelindung lubang kabel kotak panel", ItemCategory.BAHAN, "Unit", 16, 16, location = "Rak Enclosure F2", imageKey = "img_item_29"),
+        LabItemEntity(31, "TRPL-31", "MODUL 16BIT I2C ADS1115 ADC", "Analog-to-Digital Converter 16-bit 4-channel dengan amplifier pro gain", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Sensor A4", imageKey = "img_item_30"),
+        LabItemEntity(32, "TRPL-32", "Antena TOP 2.4GHz dengan Kabel SMA", "Antena eksternal 2.4GHz dengan pigtail kabel SMA untuk ESP32", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Jaringan F3", imageKey = "img_item_31"),
+        LabItemEntity(33, "TRPL-33", "Kabel Data Micro-USB / Type-C IoT", "Kabel data & daya berpelindung untuk pemrograman ESP32 dan Raspberry Pi Pico", ItemCategory.BAHAN, "Unit", 15, 15, location = "Rak Mikrokontroler A1", imageKey = "img_item_32"),
+        LabItemEntity(34, "TRPL-34", "Sepatu Bot (Ukuran 40)", "Sepatu Bot Ukuran 40 untuk keselamatan praktik lapangan", ItemCategory.ALAT, "Buah", 7, 7, location = "Gudang K3 G1", imageKey = "img_item_33"),
+        LabItemEntity(35, "TRPL-35", "Sepatu Bot (Ukuran 41)", "Sepatu Bot Ukuran 41 untuk keselamatan praktik lapangan", ItemCategory.ALAT, "Buah", 7, 7, location = "Gudang K3 G1", imageKey = "img_item_33"),
+        LabItemEntity(36, "TRPL-36", "Sepatu Bot (Ukuran 42)", "Sepatu Bot Ukuran 42 untuk keselamatan praktik lapangan", ItemCategory.ALAT, "Buah", 7, 7, location = "Gudang K3 G1", imageKey = "img_item_33"),
+        LabItemEntity(37, "TRPL-37", "Helm Safety", "Helm Safety warna Putih standar pelindung kepala", ItemCategory.ALAT, "Buah", 5, 5, location = "Gudang K3 G2", imageKey = "img_item_34"),
+        LabItemEntity(38, "TRPL-38", "Rompi Safety", "Rompi Safety warna Kuning dengan reflektor visibilitas tinggi", ItemCategory.ALAT, "Buah", 5, 5, location = "Gudang K3 G2", imageKey = "img_item_35"),
+        LabItemEntity(39, "TRPL-39", "Parang", "Parang praktik lapangan dengan sarung pengaman", ItemCategory.ALAT, "Buah", 5, 5, location = "Gudang K3 G3", imageKey = "img_item_36"),
+        LabItemEntity(40, "TRPL-40", "Raspberry Pi 3 Model B+", "Single Board Computer Raspberry Pi 3 Model B+ quad-core Wi-Fi", ItemCategory.ALAT, "Buah", 8, 8, location = "Rak SBC D2", imageKey = "img_item_37"),
+        LabItemEntity(41, "TRPL-41", "Micro SD", "Micro SD Class 10 V-GEN turbo series untuk sistem operasi SBC", ItemCategory.ALAT, "Buah", 8, 8, location = "Rak SBC D2", imageKey = "img_item_38"),
+        LabItemEntity(42, "TRPL-42", "Globe 30cm", "Globe geografis diameter 30cm untuk alat peraga sistem koordinat", ItemCategory.ALAT, "Buah", 1, 1, location = "Lemari Peraga D3", imageKey = "img_item_39"),
+        LabItemEntity(43, "TRPL-43", "Audio Mixer", "Laxcme Audio 4-channel mixer professional bluetooth 48V Phantom Power DJ Audio Mixer", ItemCategory.ALAT, "Buah", 1, 1, location = "Lemari Multimedia D4", imageKey = "img_item_40"),
+        LabItemEntity(44, "TRPL-44", "Raspberry Pi Pico", "Raspberry Pi Pico W H with RP2040 Dual Built-In WiFi & Bluetooth (Soldered Pin Header)", ItemCategory.ALAT, "Unit", 16, 16, location = "Rak Mikrokontroler A1", imageKey = "img_item_41"),
+        LabItemEntity(45, "TRPL-45", "Towerpro Motor Servo", "Towerpro Motor Servo MG90 MG-90 360 Derajat", ItemCategory.ALAT, "Unit", 20, 20, location = "Rak Aktuator C1", imageKey = "img_item_42"),
+        LabItemEntity(46, "TRPL-46", "Motor Stepper CNC", "Motor Stepper 5V 28BYJ-48 + Driver ULN2003 SMD CNC Motor Stepper", ItemCategory.ALAT, "Unit", 30, 30, location = "Rak Aktuator C1", imageKey = "img_item_11"),
+        LabItemEntity(47, "TRPL-47", "Multimeter Digital Lab", "Multimeter digital ukur tegangan AC/DC, arus, dan resistansi rangkaian", ItemCategory.ALAT, "Unit", 6, 6, location = "Lemari Instrumen E2", imageKey = "img_item_43"),
+        LabItemEntity(48, "TRPL-48", "OLED Display", "OLED Display 0.96 Inch I2C 128x64 Layar OLED untuk Arduino, ESP32, dan Proyek DIY - White VCC", ItemCategory.ALAT, "Unit", 20, 20, location = "Rak Display A4", imageKey = "img_item_44"),
+        LabItemEntity(49, "TRPL-49", "Baterai Flattop", "Baterai Tipe Li-ion 18650 3000mAh Flattop 3.7V UNG2 isi 2 PCS - Flattop", ItemCategory.BAHAN, "Unit", 16, 16, location = "Rak Power Supply F1", imageKey = "img_item_45"),
+        LabItemEntity(50, "TRPL-50", "Baterai Adaptor Charger", "Baterai Tipe Li-ion 18650 3000mAh Flattop 3.7V UNG2 isi 2 PCS - Adaptor Charger", ItemCategory.ALAT, "Unit", 2, 2, location = "Rak Power Supply F1", imageKey = "img_item_46"),
+        LabItemEntity(51, "TRPL-51", "Kotak Baterai & DC StepDown LM2596", "Kotak Baterai 18650 2 Slot 2S 7.4V & Modul DC-DC Step Down LM2596 Adjustable 4~40V to 1.3~37V + LED Voltmeter", ItemCategory.BAHAN, "Unit", 30, 30, location = "Rak Power Supply F1", imageKey = "img_item_48")
+    )
+}
