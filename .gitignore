@@ -1,0 +1,5 @@
+.copilot/
+data/*.sqlite
+data/*.sqlite-*
+.env
+
